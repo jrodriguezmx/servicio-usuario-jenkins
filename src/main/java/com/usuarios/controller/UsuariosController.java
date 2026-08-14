@@ -16,7 +16,7 @@ import com.usuarios.service.UsuarioService;
 @RequestMapping("/api/v1/usuarios")
 public class UsuariosController {
 	
-	private final UsuarioService usuarioService;
+	private  UsuarioService usuarioService;
 	
 	
 	

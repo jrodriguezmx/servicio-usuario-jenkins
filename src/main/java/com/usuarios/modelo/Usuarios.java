@@ -1,32 +1,42 @@
 package com.usuarios.modelo;
 
 import jakarta.persistence.Column;
-
-
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
-
 @Entity
 @Table(name = "usuarios")
-
 public class Usuarios {
-	
+
 	@Id
 	@Column(name = "id")
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	private Integer id;
+
 	@Column(name = "username", nullable = false, length = 50)
 	private String username;
-	@Column(name = "password" , nullable = false, length = 200)
+
+	@Column(name = "password", nullable = false, length = 200)
 	private String password;
-	@Column(name = "role" , nullable = false, length = 50)
+
+	@Column(name = "role", nullable = false, length = 50)
 	private String role;
-	
-	
+
+	public Usuarios() {
+		super();
+	}
+
+	public Usuarios(Integer id, String username, String password, String role) {
+		super();
+		this.id = id;
+		this.username = username;
+		this.password = password;
+		this.role = role;
+	}
+
 	public Integer getId() {
 		return id;
 	}
@@ -51,14 +61,5 @@ public class Usuarios {
 	public void setRole(String role) {
 		this.role = role;
 	}
-	public Usuarios(Integer id, String username, String password, String role) {
-		super();
-		this.id = id;
-		this.username = username;
-		this.password = password;
-		this.role = role;
-	}
-	
-	
 
 }
