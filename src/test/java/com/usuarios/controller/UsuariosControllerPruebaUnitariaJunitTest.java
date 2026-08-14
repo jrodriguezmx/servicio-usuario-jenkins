@@ -29,12 +29,7 @@ public class UsuariosControllerPruebaUnitariaJunitTest {
 	@Test
 	@DisplayName("Debe listar todos los usuarios")
 	void listarPersonas() throws Exception{
-		Usuarios usuarios = Usuarios.builder()
-				.id(1)
-				.username("admin")
-				.password("pass")
-				.role("ROLE_ADMIN")
-				.build();
+		Usuarios usuarios = new Usuarios(1,"admin","pass", "ROLE_ADMIN");
 		when(usuarioService.listarUsuarios()).thenReturn(List.of(usuarios));
 		
 		mockMvc.perform(get("/api/v1/usuarios/listar"))
