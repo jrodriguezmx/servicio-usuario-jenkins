@@ -2,8 +2,6 @@ package com.usuarios.controller;
 
 import java.util.List;
 
-
-
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
@@ -16,10 +14,9 @@ import com.usuarios.service.UsuarioService;
 @RequestMapping("/api/v1/usuarios")
 public class UsuariosController {
 	
-	private  UsuarioService usuarioService;
+	private UsuarioService usuarioService;
 	
-	
-	
+
 	public UsuariosController(UsuarioService usuarioService) {
 		super();
 		this.usuarioService = usuarioService;

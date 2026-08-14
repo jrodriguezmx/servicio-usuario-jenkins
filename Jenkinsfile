@@ -37,9 +37,9 @@ pipeline {
 
         stage('Pruebas Unitarias') {
             steps {
-                echo 'Ejecutando prueba unitaria específica: UsuarioControllerPruebaUnitariaJunitTest...'
+                echo 'Ejecutando prueba unitaria específica: UsuariosControllerPruebaUnitariaJunitTest...'
                 // Ejecuta únicamente tu clase de prueba JUnit
-                sh './mvnw test -Dtest=UsuarioControllerPruebaUnitariaJunitTest'
+                sh './mvnw test -Dtest=UsuariosControllerPruebaUnitariaJunitTest'
             }
         }
 
